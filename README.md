@@ -29,6 +29,7 @@ Expected moves made out of 5, with the skill and without it.
 
 | Skill | Book | With | Without |
 |---|---|---|---|
+| [`briefing-developers-and-agents`](organisation/briefing-developers-and-agents/) | Jeff Lawson, *Ask Your Developer* (2021) | 4.4 | 2.6 |
 | [`mythical-man-month`](organisation/mythical-man-month/) | Frederick P. Brooks Jr., *The Mythical Man-Month* (1975, 1995) | 4.4 | 3.1 |
 | [`working-across-cultures`](organisation/working-across-cultures/) | Erin Meyer, *The Culture Map* (2014) | 4.3 | 3.7 |
 

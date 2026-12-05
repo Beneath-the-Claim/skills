@@ -47,6 +47,14 @@
       "homepage": "https://beneaththeclaim.com/writing/the-pragmatic-programmer-in-the-age-of-ai/"
     },
     {
+      "name": "briefing-developers-and-agents",
+      "source": "./organisation/briefing-developers-and-agents",
+      "description": "Rules from a review of Jeff Lawson's Ask Your Developer (2021): the principles that still hold when agents write much of the code and the scarce input is the customer's problem",
+      "category": "organisation",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/ask-your-developer-in-the-age-of-ai/"
+    },
+    {
       "name": "mythical-man-month",
       "source": "./organisation/mythical-man-month",
       "description": "Rules from a review of Frederick P. Brooks Jr.'s The Mythical Man-Month (1975, 1995): the principles that still hold when agents write the code",

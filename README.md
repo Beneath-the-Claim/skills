@@ -8,7 +8,7 @@ not apply them by habit.
 
 Each skill is one folder in the open [Agent Skills](https://agentskills.io/specification) format: a `SKILL.md`
 plus reference files. Each was tested on three tasks written by someone who had not seen it: once, or once per
-version for `build-buy-or-agents` (two versions) and `data-engineering-lifecycle` (three). The table gives the
+version for `architecture-checks` and `build-buy-or-agents` (two versions each) and `data-engineering-lifecycle` (three). The table gives the
 published version's result; every result, with what it does and does not show, is in the skill's README.
 
 ## Skills
@@ -19,6 +19,7 @@ Expected moves made out of 5, with the skill and without it.
 
 | Skill | Book | With | Without |
 |---|---|---|---|
+| [`architecture-checks`](engineering/architecture-checks/) | Christian Ciceri and nine co-authors, *Software Architecture Metrics* (2022) | 1.6 | 0.2 |
 | [`build-buy-or-agents`](engineering/build-buy-or-agents/) | Vlad Khononov, *Learning Domain-Driven Design* (2021) | 2.3 | 0.9 |
 | [`data-engineering-lifecycle`](engineering/data-engineering-lifecycle/) | Joe Reis and Matt Housley, *Fundamentals of Data Engineering* (2022) | 1.9 | 1.9 |
 | [`distributed-architecture-trade-offs`](engineering/distributed-architecture-trade-offs/) | Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani, *Software Architecture: The Hard Parts* (2021) | 4.4 | 3.1 |
@@ -53,8 +54,8 @@ the skill's folder, for example `engineering/domain-driven-design/`, into your a
 The skills are not affiliated with, sponsored by or endorsed by the books' authors or publishers. Each is a set
 of rules written after reviewing the book it names; none quotes the book or carries its text. A title is named
 only to say which book a skill comes from. *The Pragmatic Programmer* is a trademark of The Pragmatic
-Programmers, LLC, and *Software Architecture: The Hard Parts*, *Fundamentals of Data Engineering* and
-*Learning Domain-Driven Design* of O'Reilly Media, Inc.; the other titles belong to their owners. *The Culture Map* is also the name of The Culture Map Inc., which runs its author's website; the
+Programmers, LLC, and *Software Architecture: The Hard Parts*, *Software Architecture Metrics*,
+*Fundamentals of Data Engineering* and *Learning Domain-Driven Design* of O'Reilly Media, Inc.; the other titles belong to their owners. *The Culture Map* is also the name of The Culture Map Inc., which runs its author's website; the
 skills are not affiliated with it either.
 
 ## Licence

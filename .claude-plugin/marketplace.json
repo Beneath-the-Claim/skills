@@ -7,6 +7,14 @@
   },
   "plugins": [
     {
+      "name": "architecture-checks",
+      "source": "./engineering/architecture-checks",
+      "description": "Rules from a review of Ciceri and nine co-authors' Software Architecture Metrics (2022): the principles for measuring a system's design that still hold when agents write much of the code",
+      "category": "engineering",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/software-architecture-metrics-in-the-age-of-ai/"
+    },
+    {
       "name": "build-buy-or-agents",
       "source": "./engineering/build-buy-or-agents",
       "description": "Rules from a review of Vlad Khononov's Learning Domain-Driven Design (2021): the principles that still hold when leaders decide what to build, buy, outsource or give to agents",

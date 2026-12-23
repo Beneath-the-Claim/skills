@@ -4,7 +4,7 @@ Read this when the user is judging a debt or maintainability score, or choosing 
 system. The eight moves in `SKILL.md` still apply; this file adds the detail.
 
 - **Split the debt in two.** (Implementation debt versus architecture debt, chapter 4: *strengthens*.) Long methods and
-  missing tests can go to agents in passing. Tangled dependencies and duplicated responsibilities need people to decide
+  empty catch blocks can go to agents in passing. Tangled dependencies and duplicated responsibilities need people to decide
   first.
 - **Ask who and what produced the score.** (Compare MMI scores only with care, chapter 4: *holds*; Good components can hide
   bad packages, chapter 9: *holds*.) Another tool or reviewer gives another number, and a good average can hide the
@@ -15,7 +15,8 @@ system. The eight moves in `SKILL.md` still apply; this file adds the detail.
 - **Price both ways out on one slice.** (Two ways out: refactor or replace, chapter 4: *holds*; The Modularity Maturity Index,
   chapter 4: *bends*.) Pick a slice that changes often, and measure money, review hours, days and faults found
   afterwards. Reported agent-led rewrites that went well stood on a very strong test suite, so without one the first
-  spending is on tests that describe today's behaviour.
+  spending is on tests that record today's behaviour, with a person who knows the business confirming that each result
+  is the intended one.
 - **Look for circles before you divide a system among owners, teams or agents.** (Zero cycles between namespaces or
   packages, chapter 9: *holds*.) Two parts that need each other cannot be understood or changed one at a time. Give both
   to one owner, or break the circle first.

@@ -106,4 +106,4 @@ No principle in the book breaks, by agents or otherwise. The nearest is code rep
 read "cheap to build" as "free to run": every split, saga and copy an agent makes cheaply still costs at runtime
 what the book says it costs.
 
-The reasoning behind every ruling: [the verdict](https://beneaththeclaim.com/writing/software-architecture-the-hard-parts-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/software-architecture-the-hard-parts-in-its-own-time/).
+The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/software-architecture-the-hard-parts-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/software-architecture-the-hard-parts-in-its-own-time/).

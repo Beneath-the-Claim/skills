@@ -8,11 +8,11 @@ the principles that bend are given in the form in which they still hold.
 Free. One folder in the open Agent Skills format: `data-engineering-lifecycle/SKILL.md` plus five reference files.
 Copy the folder into your agent's skills directory.
 
-- Why each rule got its ruling: [the verdict](https://beneaththeclaim.com/writing/fundamentals-of-data-engineering-in-the-age-of-ai/)
+- The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/fundamentals-of-data-engineering-in-the-age-of-ai/)
 - The book in its own world: [the review](https://beneaththeclaim.com/writing/fundamentals-of-data-engineering-in-its-own-time/)
 
-The skill is not affiliated with, sponsored by or endorsed by the book's authors or publisher, and quotes none of the
-book. *Fundamentals of Data Engineering* is a trademark of O'Reilly Media, Inc.
+The skill is not affiliated with, sponsored by or endorsed by the book's authors or publisher. It names
+the book's ideas in short labels, some of them the book's own words, and reproduces no passage from it. *Fundamentals of Data Engineering* is a trademark of O'Reilly Media, Inc.
 
 ## Tested
 

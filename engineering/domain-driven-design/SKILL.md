@@ -82,4 +82,4 @@ Apply these to EVERY task, whichever file you read. The reference files add deta
   design for weaker developers, because they fence in the capable. Agents are fallible designers, and a fence around
   what they may change costs capable people nothing if those people can step past it. Rule 6 is its new form.
 
-The reasoning behind every ruling: [the verdict](https://beneaththeclaim.com/writing/domain-driven-design-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/domain-driven-design-in-its-own-time/).
+The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/domain-driven-design-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/domain-driven-design-in-its-own-time/).

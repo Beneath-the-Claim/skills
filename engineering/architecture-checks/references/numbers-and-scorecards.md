@@ -14,7 +14,7 @@ Read this when the user is choosing metrics, building a scorecard, or setting ta
   chapter 1: *holds*; Define failure from the user's side, chapter 1: *holds*.) Start the lead-time clock at the commit, so
   the wait for review shows. A failure is a user who cannot finish the job. A change that counts towards speed counts
   its outage too. Report a monthly average, never the latest reading (Never headline the latest reading, chapter 1:
-  *holds*).
+  *holds*). Recoveries are few, so look back about four months for them and show the longest beside the average.
 - **Count failures and rework per change and in total.** (Change failure rate, chapter 1: *bends*; Evitable Integration
   Issues per Iteration, chapter 5: *bends*.) A larger pile of changes hides the trend in either number alone.
 - **Hand an agent the reason with the number.** (A metric cannot say what to do, chapter 10: *strengthens*.) Give it the goal

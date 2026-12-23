@@ -105,4 +105,4 @@ criticism (Upgraders: words that strengthen criticism, chapter 2: *bends*): it r
 their own, and it would break if most written text passed through a model, because the cue would then belong to the
 tool. Until then, read directness from live talk and from writing no tool touched.
 
-The reasoning behind every ruling: [the verdict](https://beneaththeclaim.com/writing/the-culture-map-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/the-culture-map-in-its-own-time/).
+The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/the-culture-map-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/the-culture-map-in-its-own-time/).

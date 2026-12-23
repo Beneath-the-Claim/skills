@@ -7,14 +7,14 @@ much of the code. Nothing in the book broke; several of its answers are priced a
 Free. One folder in the open Agent Skills format: `build-buy-or-agents/SKILL.md` plus four reference files. Copy the
 folder into your agent's skills directory.
 
-- Why each rule got its ruling: [the verdict](https://beneaththeclaim.com/writing/learning-domain-driven-design-in-the-age-of-ai/)
+- The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/learning-domain-driven-design-in-the-age-of-ai/)
 - The book in its own world: [the review](https://beneaththeclaim.com/writing/learning-domain-driven-design-in-its-own-time/)
 
 It leaves naming concepts and drawing boundaries to the `domain-driven-design` skill in this repository, and coupling
 to the book's author's own free `modularity` plugin.
 
-The skill is not affiliated with, sponsored by or endorsed by the book's author or publisher, and quotes none of the
-book. *Learning Domain-Driven Design* is a trademark of O'Reilly Media, Inc.
+The skill is not affiliated with, sponsored by or endorsed by the book's author or publisher. It names
+the book's ideas in short labels, some of them the book's own words, and reproduces no passage from it. *Learning Domain-Driven Design* is a trademark of O'Reilly Media, Inc.
 
 ## Tested
 

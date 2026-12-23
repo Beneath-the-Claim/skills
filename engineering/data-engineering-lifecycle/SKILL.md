@@ -129,4 +129,4 @@ Apply these to EVERY task, whichever file you read. The reference files add deta
 Do not read "cheap to write" as "free to run": every pipeline an agent writes still has to be secured, governed,
 monitored and trusted, and the undercurrents now carry most of that work.
 
-The reasoning behind every ruling: [the verdict](https://beneaththeclaim.com/writing/fundamentals-of-data-engineering-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/fundamentals-of-data-engineering-in-its-own-time/).
+The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/fundamentals-of-data-engineering-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/fundamentals-of-data-engineering-in-its-own-time/).

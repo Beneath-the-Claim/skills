@@ -79,4 +79,4 @@ Nothing in this book broke. These bend, and the rules above and in the reference
 - **Organisational incrementalism** (chapter 6): small autonomous teams still, but count the agents each person
   directs, and write down the steps the agents follow.
 
-The reasoning behind every ruling: [the verdict](https://beneaththeclaim.com/writing/modern-software-engineering-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/modern-software-engineering-in-its-own-time/).
+The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/modern-software-engineering-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/modern-software-engineering-in-its-own-time/).

@@ -98,4 +98,4 @@ Apply these to EVERY task, whichever file you read. The reference files add deta
 Nothing in this book. Do not tell the user that agents end buying, outsourcing or hiring juniors: each keeps a reason
 that writing cost never touched, and redoing the sum sometimes returns the old answer.
 
-The reasoning behind every ruling: [the verdict](https://beneaththeclaim.com/writing/learning-domain-driven-design-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/learning-domain-driven-design-in-its-own-time/).
+The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/learning-domain-driven-design-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/learning-domain-driven-design-in-its-own-time/).

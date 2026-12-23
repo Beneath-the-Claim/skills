@@ -86,5 +86,5 @@ repeat these.
   person steps in. Give a range for the whole and let the first iterations set the schedule.
 - **Learning layout tools and proofreading by hand** (Topic 7).
 
-The reasoning behind every ruling: [the verdict](https://beneaththeclaim.com/writing/the-pragmatic-programmer-in-the-age-of-ai/). The book in its own world:
+The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/the-pragmatic-programmer-in-the-age-of-ai/). The book in its own world:
 [the review](https://beneaththeclaim.com/writing/the-pragmatic-programmer-in-its-own-time/).

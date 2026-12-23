@@ -8,11 +8,11 @@ they still hold.
 Free. One folder in the open Agent Skills format: `distributed-architecture-trade-offs/SKILL.md` plus five reference
 files. Copy the folder into your agent's skills directory.
 
-- Why each rule got its ruling: [the verdict](https://beneaththeclaim.com/writing/software-architecture-the-hard-parts-in-the-age-of-ai/)
+- The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/software-architecture-the-hard-parts-in-the-age-of-ai/)
 - The book in its own world: [the review](https://beneaththeclaim.com/writing/software-architecture-the-hard-parts-in-its-own-time/)
 
-The skill is not affiliated with, sponsored by or endorsed by the book's authors or publisher, and quotes none of the
-book. *Software Architecture: The Hard Parts* is a trademark of O'Reilly Media, Inc.
+The skill is not affiliated with, sponsored by or endorsed by the book's authors or publisher. It names
+the book's ideas in short labels, some of them the book's own words, and reproduces no passage from it. *Software Architecture: The Hard Parts* is a trademark of O'Reilly Media, Inc.
 
 ## Tested
 

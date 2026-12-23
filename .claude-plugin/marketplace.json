@@ -7,6 +7,14 @@
   },
   "plugins": [
     {
+      "name": "answering-for-agent-code",
+      "source": "./engineering/answering-for-agent-code",
+      "description": "Rules from a review of Robert C. Martin's The Clean Coder (2011): the principles that still hold for a programmer who answers for code that agents write",
+      "category": "engineering",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/the-clean-coder-in-the-age-of-ai/"
+    },
+    {
       "name": "architecture-checks",
       "source": "./engineering/architecture-checks",
       "description": "Rules from a review of Ciceri and nine co-authors' Software Architecture Metrics (2022): the principles for measuring a system's design that still hold when agents write much of the code",
@@ -23,12 +31,28 @@
       "homepage": "https://beneaththeclaim.com/writing/learning-domain-driven-design-in-the-age-of-ai/"
     },
     {
+      "name": "changing-code-with-agents",
+      "source": "./engineering/changing-code-with-agents",
+      "description": "Rules from a review of Maximiliano Contieri's Clean Code Cookbook (2023): the principles that still hold when agents change existing code",
+      "category": "engineering",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/clean-code-cookbook-in-the-age-of-ai/"
+    },
+    {
       "name": "data-engineering-lifecycle",
       "source": "./engineering/data-engineering-lifecycle",
       "description": "Rules from a review of Joe Reis and Matt Housley's Fundamentals of Data Engineering (2022): the principles that still hold when agents write the pipelines and read the data",
       "category": "engineering",
       "license": "MIT",
       "homepage": "https://beneaththeclaim.com/writing/fundamentals-of-data-engineering-in-the-age-of-ai/"
+    },
+    {
+      "name": "deciding-with-engineering-laws",
+      "source": "./engineering/deciding-with-engineering-laws",
+      "description": "Rules from a review of Milan Milanović's Laws of Software Engineering (2026): the ideas that still hold for a decision about software work when agents write much of the code",
+      "category": "engineering",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/laws-of-software-engineering-in-the-age-of-ai/"
     },
     {
       "name": "distributed-architecture-trade-offs",
@@ -55,12 +79,36 @@
       "homepage": "https://beneaththeclaim.com/writing/a-philosophy-of-software-design-in-the-age-of-ai/"
     },
     {
+      "name": "measuring-delivery",
+      "source": "./engineering/measuring-delivery",
+      "description": "Rules from a review of Forsgren, Humble and Kim's Accelerate (2018): the ideas on measuring and improving delivery that still hold when agents write much of the code",
+      "category": "engineering",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/accelerate-in-the-age-of-ai/"
+    },
+    {
       "name": "modern-software-engineering",
       "source": "./engineering/modern-software-engineering",
       "description": "Rules from a review of David Farley's Modern Software Engineering (2021): the principles that still hold when agents write the code",
       "category": "engineering",
       "license": "MIT",
       "homepage": "https://beneaththeclaim.com/writing/modern-software-engineering-in-the-age-of-ai/"
+    },
+    {
+      "name": "ordering-designs-from-agents",
+      "source": "./engineering/ordering-designs-from-agents",
+      "description": "Rules from a review of Kristian Köhler's Software Architecture and Design (2025): the ideas that still hold when you order a design from an agent or judge one",
+      "category": "engineering",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/software-architecture-and-design-in-the-age-of-ai/"
+    },
+    {
+      "name": "preparing-work-for-agents",
+      "source": "./engineering/preparing-work-for-agents",
+      "description": "Rules from a review of Mohapatra and Rath's Fundamentals of Software Engineering (second edition, 2025): the ideas that still hold when you hand software work to agents",
+      "category": "engineering",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/fundamentals-of-software-engineering-in-the-age-of-ai/"
     },
     {
       "name": "programmer-craft",
@@ -71,6 +119,22 @@
       "homepage": "https://beneaththeclaim.com/writing/the-pragmatic-programmer-in-the-age-of-ai/"
     },
     {
+      "name": "shipping-agent-written-code",
+      "source": "./engineering/shipping-agent-written-code",
+      "description": "Rules from a review of Dave Farley's The Software Developers' Guidebook (2025): the practices that still hold when agents write much of the code you test, merge and release",
+      "category": "engineering",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/the-software-developers-guidebook-in-the-age-of-ai/"
+    },
+    {
+      "name": "testing-agent-written-software",
+      "source": "./engineering/testing-agent-written-software",
+      "description": "Rules from a review of Bernard Homès's Fundamentals of Software Testing (second edition, 2024): the ideas that still hold when agents write the code and most of the tests",
+      "category": "engineering",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/fundamentals-of-software-testing-in-the-age-of-ai/"
+    },
+    {
       "name": "briefing-developers-and-agents",
       "source": "./organisation/briefing-developers-and-agents",
       "description": "Rules from a review of Jeff Lawson's Ask Your Developer (2021): the principles that still hold when agents write much of the code and the scarce input is the customer's problem",
@@ -79,12 +143,44 @@
       "homepage": "https://beneaththeclaim.com/writing/ask-your-developer-in-the-age-of-ai/"
     },
     {
+      "name": "designing-teams-and-agents",
+      "source": "./organisation/designing-teams-and-agents",
+      "description": "Rules from a review of Skelton and Pais's Team Topologies (second edition, 2025): the ideas that still hold when teams and agents share the work",
+      "category": "organisation",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/team-topologies-in-the-age-of-ai/"
+    },
+    {
+      "name": "judging-claims-in-a-mania",
+      "source": "./organisation/judging-claims-in-a-mania",
+      "description": "Rules from a review of Adam Smith's The Money Game (1968): the ideas that still hold when someone has to judge a claim made in a market mania",
+      "category": "organisation",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/the-money-game-in-the-age-of-ai/"
+    },
+    {
       "name": "mythical-man-month",
       "source": "./organisation/mythical-man-month",
       "description": "Rules from a review of Frederick P. Brooks Jr.'s The Mythical Man-Month (1975, 1995): the principles that still hold when agents write the code",
       "category": "organisation",
       "license": "MIT",
       "homepage": "https://beneaththeclaim.com/writing/the-mythical-man-month-in-the-age-of-ai/"
+    },
+    {
+      "name": "running-agent-work",
+      "source": "./organisation/running-agent-work",
+      "description": "Rules from a review of Jeffrey Liker's The Toyota Way (second edition, 2021): the principles that still hold when agents do work that people have to check",
+      "category": "organisation",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/the-toyota-way-in-the-age-of-ai/"
+    },
+    {
+      "name": "testing-a-strategy",
+      "source": "./organisation/testing-a-strategy",
+      "description": "Rules from a review of Richard Rumelt's Good Strategy Bad Strategy (2011): the ideas that still hold when a model writes the strategy text",
+      "category": "organisation",
+      "license": "MIT",
+      "homepage": "https://beneaththeclaim.com/writing/good-strategy-bad-strategy-in-the-age-of-ai/"
     },
     {
       "name": "working-across-cultures",

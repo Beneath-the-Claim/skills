@@ -98,4 +98,4 @@ advice was to watch only whether each team's own count rises. Once agents write 
 agents, not the team, and a rising number becomes a target. Do not plan or judge teams by it, even per team; watch
 what reaches customers instead (Ask what customer problem it solves, chapter 4: *strengthens*).
 
-The reasoning behind every ruling: [the verdict](https://beneaththeclaim.com/writing/ask-your-developer-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/ask-your-developer-in-its-own-time/).
+The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/ask-your-developer-in-the-age-of-ai/). The book in its own world: [the review](https://beneaththeclaim.com/writing/ask-your-developer-in-its-own-time/).

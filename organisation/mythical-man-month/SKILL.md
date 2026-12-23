@@ -67,5 +67,5 @@ these.
 - "Everyone sees everything" in place of precise interfaces (chapter 7). Brooks withdrew this too:
   information hiding is right, and it is what fits in a context window.
 
-The reasoning behind every ruling: [the verdict](https://beneaththeclaim.com/writing/the-mythical-man-month-in-the-age-of-ai/). The book in its own world:
+The main rulings, argued in full: [the verdict](https://beneaththeclaim.com/writing/the-mythical-man-month-in-the-age-of-ai/). The book in its own world:
 [the review](https://beneaththeclaim.com/writing/the-mythical-man-month-in-its-own-time/).

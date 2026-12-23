@@ -15,7 +15,7 @@ the book's ideas in short labels, some of them the book's own words, and reprodu
 
 ## Tested
 
-On three tasks written by someone who had not seen the skill, answers made **4.4 of 5 expected moves
+On three tasks written by an AI agent that had read the verdict and not the skill, answers made **4.4 of 5 expected moves
 with it and 3.1 without**. Three fresh runs per task and arm, answers filed under random ids, two blind
 graders who agreed on every score, and six hidden control answers that scored 5 and 0 as they should.
 
@@ -28,5 +28,8 @@ What that means and what it does not:
 - Author, answering agents and graders were the same model family. Three runs a cell.
 
 This is version four. Versions one to three, each tested on a single unseen task, scored 3.0 with the
-skill against 1.8, 2.0 and 3.3 without; on the last of those the skill did not help, which is what
-version four fixed.
+skill against 1.8, 2.0 and 3.3 without; on the last of those the skill did not help. Version four
+was written to mend that, and no move scored lower with it on its three tasks, but it was not run again on that one.
+
+After the test an AI agent that had no part in making it checked the skill, and one line was corrected: how the
+book's claim of a tenfold gain is put. The test was not run again.

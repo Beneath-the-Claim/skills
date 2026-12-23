@@ -15,7 +15,7 @@ the book's ideas in short labels, some of them the book's own words, and reprodu
 
 ## Tested
 
-On three tasks written by someone who had not seen the skill, answers made **4.2 of 5 expected moves with it and
+On three tasks written by an AI agent that had read the verdict and not the skill, answers made **4.2 of 5 expected moves with it and
 2.3 without**. Three fresh runs per task and arm, answers filed under random ids, two blind graders who agreed on
 117 of 120 scores, and six hidden control answers that scored 5 and 0 as they should.
 
@@ -31,8 +31,15 @@ What that means and what it does not:
 - The test shows that answers make the moves. It does not show that the plans would work.
 - Author, answering model and graders were the same model family. Three runs a cell, one skill version, one run of
   the test.
+- The rules that have every session read a glossary, a map or a vision statement rest on reasoning. In the study the
+  verdict cites, files written to brief agents did not generally raise success, and they added over 20 per cent to
+  the cost on average.
 
-The skill was written against what the bare model leaves out on three tasks of my own: it already wrote a glossary, cut services along the business, dropped shared libraries
-and pinned behaviour with tests, but it did not guard a consistency rule with one root, mark the core, revise the
-model before agents copied it, use the glossary in prompts as well as code, write the context map where agents
-read it, or fence agents with permissions the tools enforce. Those are the six rules in `SKILL.md`.
+The skill was written against what the bare model leaves out on three tasks of my own: it already wrote a glossary,
+cut services along the business, dropped shared libraries and pinned behaviour with tests, but it did not guard a
+consistency rule with one root, mark the core, revise the model before agents copied it, use the glossary in
+prompts as well as code, write the context map where agents read it, or fence agents with permissions the tools
+enforce. Those are the six rules in `SKILL.md`.
+
+After the test an AI agent that had no part in making it checked the skill, and one line was corrected: generic
+parts that handle sign-in, payments or personal data no longer get a light review. The test was not run again.

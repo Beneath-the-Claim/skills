@@ -40,8 +40,8 @@ Detail for rules 1, 3, 4 and 5 of `SKILL.md`. Apply the five rules there first.
 
 ## Review, ownership and the platform
 
-- **Quality still gives first** when agents let you promise more features: say which of scope, date, cost and quality
-  you are trading. (Four attributes: pick three, chapter 10: *strengthens*.)
+- **Quality still gives first** when agents let you promise more features: say which of features, deadline, quality
+  and certainty you are trading. (Four attributes: pick three, chapter 10: *strengthens*.)
 - **Whether code is good now depends on who reviews and checks it**, not on how fast it was written. (False
   dichotomy: fast versus good, chapter 11: *bends*.)
 - **Gates in permissions, not queues.** Agents cannot wait in a ticket queue; enforce the security bar in tooling,

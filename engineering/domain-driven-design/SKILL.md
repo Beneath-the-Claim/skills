@@ -51,8 +51,8 @@ Apply these to EVERY task, whichever file you read. The reference files add deta
 4. **Mark the core in the repository, and send its changes to the best reviewers and the domain experts.** (CORE
    DOMAIN, chapter 15: *holds*; HIGHLIGHTED CORE, chapter 15: *strengthens*; Put top talent on the core, chapter 15:
    *bends*.) Name the small part that makes the business distinct, in a file every agent reads and in its own
-   packages. Generic parts go to agents, libraries or standard components under light review; the core gets the
-   scarce judgement, which agents do not supply.
+   packages. Generic parts go to agents, libraries or standard components under light review, unless they handle
+   sign-in, payments or personal data; the core gets the scarce judgement, which agents do not supply.
 5. **Write the context map where every agent session reads it.** (CONTEXT MAP, chapter 14: *strengthens*; BOUNDED
    CONTEXT, chapter 14: *strengthens*.) Each context, its owner, and how each pair relates: one conforms, one
    translates, they share a small kernel, or they go separate ways. An agent remembers nothing between sessions, and

@@ -3,8 +3,8 @@
 **Ask three questions of any tool that promises a leap.** (No silver bullet, chapter 16: *bends*; the
 three questions: *holds*.) Which problem does it address? Is that problem essence (deciding what the
 system should be) or accident (expressing it)? Is the advance a revolution or an increment? Agents are
-the strongest candidate yet, because they touch some of the essence, and a tenfold gain in
-productivity, reliability and simplicity TOGETHER has not been shown.
+the strongest candidate yet, because they touch some of the essence, and a tenfold gain on
+whole projects has not been shown.
 
 **The gain is capped by the share of the work the tool cannot do.** (Essence and accident, chapter 16:
 *bends*.) With agents that share is deciding what is wanted and judging whether it was delivered.

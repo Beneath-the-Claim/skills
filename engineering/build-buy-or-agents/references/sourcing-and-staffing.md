@@ -6,8 +6,9 @@ rules in `SKILL.md` still apply; this file adds the detail.
 ## Sort before you price
 
 - **Judge the kind by the rules, not by the screens.** (Telling core from supporting by complexity, chapter 1:
-  *holds*.) Forms and records signal supporting work; algorithms, exceptions and conditions that must always hold
-  signal core. Where it is unclear, ask whether someone would pay for this part alone.
+  *holds*.) First set aside what others already sell or give away: that is generic, however tangled its rules. In the
+  rest, forms and records signal supporting work; algorithms, exceptions and conditions that must always hold signal
+  core. Where it is unclear, ask whether someone would pay for this part alone; if so, treat it as core.
 - **Look for the advantage outside the software too.** (The core need not be technical, chapter 1: *strengthens*.)
   Agents make ordinary software easier for every rival to have, so more of the difference sits in design, expertise,
   data and trust.

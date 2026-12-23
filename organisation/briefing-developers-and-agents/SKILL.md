@@ -46,8 +46,9 @@ Read one file, or both when the task spans them. The five rules below apply eith
 2. **Decide build or buy with the agents counted in, and buy for what the code hides.** (Build vs. Die, chapter 1:
    *strengthens*; Build AND Buy, chapter 2: *holds*.) A rival with agents will build whatever its customers touch,
    so build that. For everything else, ask what a vendor holds that no agent can write: licences, a regulator's
-   approval, contracts with banks or carriers, the data from many customers. That is what you buy; code you could
-   write cheaply is not. Before you buy an AI product, ask the developers who tried it in your own code, not the
+   approval, contracts with banks or carriers, the data from many customers. That is what a vendor's price
+   should buy. Where it pays mostly for code an agent could write, count what your own copy would cost to run and
+   secure before you build it. Before you buy an AI product, ask the developers who tried it in your own code, not the
    vendor's demo. Put the next review of each choice in the calendar, because a model or a vendor chosen today ages
    in months. (API companies sell solved problems, chapter 2: *bends*; Ask your developers what to buy, chapter 2:
    *strengthens*; Revisit build-or-buy over time, chapter 2: *strengthens*.)
@@ -60,7 +61,7 @@ Read one file, or both when the task spans them. The five rules below apply eith
    so the cost is visible where the decision is made. (Microservices: split code with teams, chapter 2:
    *strengthens*; Price internal services, chapter 2: *strengthens*.)
 4. **Write down the hypothesis before any bet, and limit work to what people can review.** (Experimentation is the
-   prerequisite to innovation, chapter 3: *strengthens*; Write it down, chapter 5: *strengthens*.) Before an
+   prerequisite to innovation, chapter 5: *strengthens*; Write it down, chapter 5: *strengthens*.) Before an
    experiment or a big build, ask two questions: what will it prove, and would success matter to the business? Write
    the answers down, because executives forget the hypothesis and agents never knew it. Agents can start a hundred
    things at once; the bottleneck is people reviewing and finishing them, so cap the work in progress at what your
@@ -94,7 +95,7 @@ Read one file, or both when the task spans them. The five rules below apply eith
 ## What breaks: do not apply it
 
 **Story points as each team's trend** (Story points track each team's trend, chapter 10: *breaks*). The book's
-advice was to watch only whether each team's own count rises. Once agents write the code, the count moves with the
+advice was to watch whether each team grows more predictable and its own count rises. Once agents write the code, the count moves with the
 agents, not the team, and a rising number becomes a target. Do not plan or judge teams by it, even per team; watch
 what reaches customers instead (Ask what customer problem it solves, chapter 4: *strengthens*).
 

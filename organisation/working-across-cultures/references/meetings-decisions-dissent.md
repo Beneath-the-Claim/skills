@@ -45,6 +45,6 @@ can say what a behaviour usually means; someone who knows both sides can say wha
 locations and rotate members, the Epilogue: *bends*.) Translation tools remove the language barrier, not the us
 versus them. Mix sites, time zones and channels in the work, and rotate who joins which meeting.
 
-**27. Staff tasks to cultural strengths, and keep a frank human critic.** (Staff tasks to cultural strengths, the
+**27. Staff tasks to the strengths each person has shown, never to a nationality, and keep a frank human critic.** (Staff tasks to cultural strengths, the
 Epilogue: *bends*.) Let a model soften feedback where that helps, but keep at least one person whose plain criticism
 the team expects.

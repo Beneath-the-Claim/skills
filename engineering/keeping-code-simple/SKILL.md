@@ -1,6 +1,6 @@
 ---
 name: keeping-code-simple
-description: Use when an engineer directs coding agents and wants the code to stay easy to understand and change - planning a module or feature before an agent builds it, choosing between designs, settling interfaces, reviewing an agent's pull request, deciding how errors and special cases are handled, naming things, writing or checking comments, splitting or joining methods and classes, or writing the standing instructions agents load. Applies the design rules of John Ousterhout's A Philosophy of Software Design (second edition, 2021) in the form in which they hold now that agents write much of the code.
+description: Use when an engineer directs coding agents and wants the code to stay easy to understand and change - planning a module or feature before an agent builds it, choosing between designs, settling interfaces, reviewing an agent's pull request, deciding how errors and special cases are handled, naming things, writing or checking comments, splitting or joining methods and classes, or writing the standing instructions agents load. Not for documenting an existing system that has no comments. Applies the design rules of John Ousterhout's A Philosophy of Software Design (second edition, 2021) in the form in which they hold now that agents write much of the code.
 ---
 
 # Rules from A Philosophy of Software Design, for engineers who direct coding agents
@@ -40,7 +40,8 @@ Use the ones the task calls for.
 
 1. **Test every important name with a search.** (Names should be precise, chapter 14: *strengthens*; Use names
    consistently, chapter 14: *strengthens*.) Search the codebase for the proposed name. If the results are mostly
-   something else, reject it. Names such as Manager, Handler, Processor, Helper, data and process fail this almost
+   something else, reject it. Judge a method's name together with its class, and keep a name that an interface, a
+   framework or the neighbouring code already fixes. Names such as Manager, Handler, Processor, Helper, data and process fail this almost
    everywhere. A piece split off from a method has to pass it too. Use one name for one thing, so that one search finds every use. An agent finds code mostly by
    searching text, and meets each name fresh in every session.
 2. **Ask the agent what was hard.** (Hard to Pick Name, chapter 14: *bends*; Hard to Describe, chapter 15: *bends*.)

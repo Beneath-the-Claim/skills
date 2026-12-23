@@ -16,7 +16,7 @@ the book's ideas in short labels, some of them the book's own words, and reprodu
 
 ## Tested
 
-On three tasks written by someone who had not seen the skill, answers made **4.6 of 5 expected moves with
+On three tasks written by an AI agent that had not seen the skill, answers made **4.6 of 5 expected moves with
 it and 4.0 without**. Three fresh runs per task and arm, answers filed under random ids, two blind graders
 who agreed on every one of 120 scores, and six hidden control answers that scored 5 and 0 as they should.
 
@@ -37,3 +37,7 @@ proposed thin slices, capped changes, a named owner and human-written acceptance
 ask for contracts and assertions, the agent's list of design decisions, tests read as a design review,
 property-based tests, or a fix to the bad pattern before the agent works near it. Those are the rules in
 `SKILL.md`.
+
+After the test an AI agent that had no part in making it checked the skill, and one line was corrected: what a
+stopped program records stays out of outsiders' sight and holds no secrets or personal data. The test was not run
+again.

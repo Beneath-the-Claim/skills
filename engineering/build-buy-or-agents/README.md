@@ -13,8 +13,9 @@ folder into your agent's skills directory.
 It leaves naming concepts and drawing boundaries to the `domain-driven-design` skill in this repository, and coupling
 to the book's author's own free `modularity` plugin.
 
-The skill is not affiliated with, sponsored by or endorsed by the book's author or publisher. It names
-the book's ideas in short labels, some of them the book's own words, and reproduces no passage from it. *Learning Domain-Driven Design* is a trademark of O'Reilly Media, Inc.
+The skill is not affiliated with, sponsored by or endorsed by the book's author or publisher. It names the book's
+ideas in short labels, some of them the book's own words, and reproduces no passage from it. *Learning
+Domain-Driven Design* is a trademark of O'Reilly Media, Inc.
 
 ## Tested
 
@@ -30,3 +31,6 @@ and two graders who could not tell which was which scored the answers.
 The rounds used different tasks, so compare across a row and not down a column. In round 2 one criterion scored lower
 with the skill: letting a new line of business keep its own copy of something the first already has (two of six scores,
 against four without it).
+
+After the test an AI agent that had no part in making it checked the skill, and one line was corrected: what others
+already sell or give away is set aside as generic before the rest is sorted. The test was not run again.

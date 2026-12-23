@@ -15,7 +15,7 @@ the book's ideas in short labels, some of them the book's own words, and reprodu
 
 ## Tested
 
-On three tasks written by someone who had not seen the skill, answers made **4.6 of 5 expected moves with it and
+On three tasks written by an AI agent that had not seen the skill, answers made **4.6 of 5 expected moves with it and
 4.4 without**. Three fresh runs per task and arm, answers filed under random ids, two blind graders who agreed on
 113 of 120 scores, and six hidden control answers that scored 5 and 0 as they should.
 
@@ -24,7 +24,7 @@ What that means and what it does not:
 - The bare model already makes nearly all of these moves. Seven of the fifteen criteria scored full marks in both
   arms, and a first task that scored 5 of 5 without the skill was replaced before the test ran.
 - The clearest gain is one move: writing a settled decision into the instructions every agent reads at the start
-  of a session. No answer without the skill did it; every answer with the skill did.
+  of a session. On the one task that scored it, no answer without the skill did it and all three with the skill did.
 - The skill also cost something. On one task it scored lower (4.2 against 4.5): one answer kept a manual sign-off
   for costly changes and framed the change as a trial, but never proposed measuring the sign-off it kept, a move
   every answer without the skill made.

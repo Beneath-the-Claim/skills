@@ -9,7 +9,8 @@ it. State each one once (rule 2), in the code as a check and in the brief as a s
 
 **A dead program does less damage than a crippled one.** (Crash early, Topic 24: *holds*.) Agent-written
 code leans towards swallowing errors and returning a default. Ask for the opposite at every boundary
-that matters: stop, say what was expected and what arrived, and leave the data untouched.
+that matters: stop, record what was expected and what arrived where users and outsiders cannot see it,
+without secrets or personal data, and leave the data untouched.
 
 **Whoever opens a resource closes it, in the same place.** (Finish what you start, act locally, Topic
 26: *holds*.) Let the language guarantee the release. One reading of the code should show both ends.

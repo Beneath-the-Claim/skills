@@ -79,7 +79,7 @@ Apply these to EVERY task, whichever file you read. The reference files add deta
    2: Plan for failure, chapter 3: *strengthens*; Zero copy cloning, chapter 6: *strengthens*; Always back up your
    data, chapter 10: *strengthens*; The data lakehouse, chapter 3: *strengthens*.) A dropped table or a bad backfill
    is now an everyday failure beside the dead disk. Agents build and test against a zero-copy clone or a development
-   copy, never the production tables; table history, time travel and point-in-time recovery cover the logical
+   copy, with sensitive fields masked or dropped first, never the production tables; table history, time travel and point-in-time recovery cover the logical
    damage; and a restore you have tested, from a copy the agents cannot delete, is the last line.
 6. **Trace every number agents build or serve back to its sources.** (Data lineage as audit trail, chapter 2:
    *strengthens*; Build, learn, improve: serving loops back, chapter 9: *bends*; Trust as the root of serving, chapter

@@ -79,7 +79,7 @@ Apply these to EVERY task, whichever file you read. The reference files add deta
    *bends*; Compensating updates and their costs, chapter 12: *strengthens*; State management and eventual
    consistency, chapter 12: *strengthens*.) A model in the orchestrator's place gives up the predictable state,
    error handling and recovery the orchestrator was chosen for. Irreversibility, not the amount, decides which steps
-   wait for a person: an email, a payment or a deletion cannot be compensated. Where an action cannot be undone,
+   wait for a person: an email or a deletion cannot be compensated, while a payment can often be refunded. Where an action cannot be undone,
    record where the saga stands and repair forward.
 
 ## What bends: apply the changed form, not the original

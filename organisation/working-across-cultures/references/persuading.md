@@ -7,8 +7,8 @@ conclusion, applications-first audiences the conclusion and the practical case f
 
 **45. Show principles-first audiences the method, and say how a model did the analysis.** (Principles-first audiences:
 method before conclusions, chapter 3: *strengthens*; Show the method at work, chapter 3: *bends*.) When a model did
-the analysis, everyone should ask how. Show the method working in the real business, because agents make
-demonstrations cheap.
+the analysis, everyone should ask how. For an applications-first audience, show the method at work instead,
+running in the real business, because agents make demonstrations cheap.
 
 **46. Give the why with every request, to people and agents alike.** (Why versus how, chapter 3: *strengthens*.)
 Principles-first colleagues need it, and so does every agent.

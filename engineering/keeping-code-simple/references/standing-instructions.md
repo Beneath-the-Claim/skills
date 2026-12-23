@@ -12,7 +12,7 @@ Detail for the file every session loads. The seven moves in `SKILL.md` apply; th
 - "Write the interface comment first and stop for approval when you add or change a public interface."
 - "When a decision lives in more than one place, leave a note at the first place naming the others."
 - "Do not catch an error only to log it. Ask before you change what an operation treats as an error."
-- "Write a comment only for what the code cannot say: the reason, the unit, the limit, the side effect."
+- "Write a comment only for what the code cannot say: what the operation promises its caller, the reason, the unit, the limit, the side effect."
 
 ## What to leave out
 

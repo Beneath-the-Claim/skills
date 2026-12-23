@@ -15,7 +15,7 @@ the book's ideas in short labels, some of them the book's own words, and reprodu
 
 ## Tested
 
-On three tasks written by someone who had not seen the skill, answers made **4.4 of 5 expected moves with it and
+On three tasks written by an AI agent that had read the verdict and not the skill, answers made **4.4 of 5 expected moves with it and
 2.6 without**. Three fresh runs per task and arm, answers filed under random ids, two blind graders who agreed on
 115 of 120 scores, and six hidden control answers that scored 5 and 0 as they should.
 
@@ -33,8 +33,13 @@ What that means and what it does not:
 - Author, answering model and graders were the same model family. Three runs a cell, one skill version, one run of
   the test.
 
-The skill was written against what the bare model leaves out on three tasks of my own. It already turned feature
-tickets into problem briefs, counted the cost of running what agents build, made the requesting team own a change in
-production and dropped story points. It did not put developers in front of customers on a schedule, buy for what a
-vendor's code hides, name one leader whose only job is the mission, cap work at what reviewers can finish, or keep
-the learning with the people. Those are the moves in the five rules of `SKILL.md`.
+The skill was written against what the bare model leaves out on three other tasks, made for its development. The
+bare model already turned feature tickets into problem briefs, counted the cost of running what agents build, made
+the requesting team own a change in production and dropped story points. It did not put developers in front of
+customers on a schedule, buy for what a vendor's code hides, name one leader whose only job is the mission, cap
+work at what reviewers can finish, or keep the learning with the people. Those are the moves in the five rules of
+`SKILL.md`.
+
+After the test an AI agent that had no part in making it checked the skill, and four lines were corrected: when a
+cheap copy is not worth building, the four things a team trades, the chapter one idea comes from, and what the book
+says about story points. The test was not run again.

@@ -24,6 +24,7 @@ Expected moves made out of 5, with the skill and without it.
 | [`data-engineering-lifecycle`](engineering/data-engineering-lifecycle/) | Joe Reis and Matt Housley, *Fundamentals of Data Engineering* (2022) | 1.9 | 1.9 |
 | [`distributed-architecture-trade-offs`](engineering/distributed-architecture-trade-offs/) | Neal Ford, Mark Richards, Pramod Sadalage and Zhamak Dehghani, *Software Architecture: The Hard Parts* (2021) | 4.4 | 3.1 |
 | [`domain-driven-design`](engineering/domain-driven-design/) | Eric Evans, *Domain-Driven Design* (2003) | 4.2 | 2.3 |
+| [`keeping-code-simple`](engineering/keeping-code-simple/) | John Ousterhout, *A Philosophy of Software Design* (2018, second edition 2021) | 1.9 | 1.0 |
 | [`modern-software-engineering`](engineering/modern-software-engineering/) | David Farley, *Modern Software Engineering* (2021) | 4.6 | 4.4 |
 | [`programmer-craft`](engineering/programmer-craft/) | Andrew Hunt and David Thomas, *The Pragmatic Programmer* (1999, 2019) | 4.6 | 4.0 |
 
